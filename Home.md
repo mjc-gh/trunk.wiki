@@ -6,9 +6,11 @@ Welcome to the trunk wiki!
 
 I am building a simple CLI tool for rebasing multiple branches at once. The program will take a file argument where each line is a branch name. The last line in the file is the “base” branch for our trunk and this branch should be based on “main”. Each line above the last line are additional branches that are based upon one another. For example, suppose the file had the following contents:
 
+```
 fix/flaky-test-issues
 chore/doc-updates
 feat/new-thing
+```
 
 The “feat/new-thing” branch should be based on main. The “chore/doc-updates” branch is based on “feat/new-thing” and the “fix/flaky-test-issues” branch is based on “chore/doc-updates”.
 
